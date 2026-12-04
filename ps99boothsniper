@@ -1,6 +1,1 @@
-task.spawn(function()
-    pcall(function()
-        loadstring(game:HttpGet("https://vault.pandauth.com/vss/8afac5167bffc6d3"))()
-    end)
-end)
-loadstring(game:HttpGet("https://vault.pandauth.com/vss/7d33fd13775f223b"))()
+loadstring(game:HttpGet("https://vault.pandauth.com/vss/89e61e8c9cb5dd53"))()
